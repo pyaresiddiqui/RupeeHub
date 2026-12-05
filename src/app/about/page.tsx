@@ -11,7 +11,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "PayConnect is a financial technology-focused business helping businesses embrace modern digital payment experiences and technology-driven financial solutions.",
+    "RupeeHub is a financial technology-focused business helping businesses embrace modern digital payment experiences and technology-driven financial solutions.",
   alternates: { canonical: "/about" },
 };
 
@@ -56,14 +56,14 @@ export default function AboutPage() {
         ]}
       />
       <PageHero
-        eyebrow="About PayConnect"
+        eyebrow="About RupeeHub"
         icon={Building2}
         crumbs={[
           { name: "Home", href: "/" },
           { name: "About Us", href: "/about" },
         ]}
         title="Technology that moves businesses forward."
-        description="PayConnect is a financial technology-focused business committed to helping businesses embrace modern digital payment experiences and technology-driven financial solutions."
+        description="RupeeHub is a financial technology-focused business committed to helping businesses embrace modern digital payment experiences and technology-driven financial solutions."
       />
 
       {/* Intro two-column */}
@@ -76,7 +76,7 @@ export default function AboutPage() {
             </h2>
             <div className="mt-6 max-w-prose space-y-4 text-[1.02rem] leading-relaxed text-slate">
               <p>
-                PayConnect was founded on a simple belief: that modern businesses deserve payment
+                RupeeHub was founded on a simple belief: that modern businesses deserve payment
                 experiences and financial technology that are clean, dependable and genuinely built
                 around how they work.
               </p>
@@ -169,7 +169,7 @@ export default function AboutPage() {
 
         <Reveal className="mt-8 max-w-prose text-sm leading-relaxed text-slate">
           <p>
-            <strong className="font-medium text-ink">Looking ahead:</strong> PayConnect is building
+            <strong className="font-medium text-ink">Looking ahead:</strong> RupeeHub is building
             toward a broader financial technology platform over time. We take a deliberate,
             responsible approach — growing our capabilities in step with real business needs and the
             permissions that apply to them.

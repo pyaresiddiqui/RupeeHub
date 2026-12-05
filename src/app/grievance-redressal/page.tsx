@@ -5,7 +5,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Grievance Redressal & Support",
   description:
-    "How to raise a concern or grievance with PayConnect and how we aim to address it.",
+    "How to raise a concern or grievance with RupeeHub and how we aim to address it.",
   alternates: { canonical: "/grievance-redressal" },
 };
 
@@ -47,7 +47,7 @@ const sections: LegalSection[] = [
   {
     heading: "Grievance contact",
     body: [
-      `For grievances and support, the primary point of contact is the PayConnect team, reachable at ${site.contact.email} and ${site.contact.phone}. The business is operated by its proprietor, ${site.proprietor}.`,
+      `For grievances and support, the primary point of contact is the RupeeHub team, reachable at ${site.contact.email} and ${site.contact.phone}. The business is operated by its proprietor, ${site.proprietor}.`,
     ],
   },
   {
@@ -59,7 +59,7 @@ const sections: LegalSection[] = [
   {
     heading: "A note on scope",
     body: [
-      "This page describes PayConnect's general approach to handling concerns relating to this website and our communications. Where a specific engagement or agreement includes its own support or grievance process, the terms of that agreement will apply.",
+      "This page describes RupeeHub's general approach to handling concerns relating to this website and our communications. Where a specific engagement or agreement includes its own support or grievance process, the terms of that agreement will apply.",
     ],
   },
 ];

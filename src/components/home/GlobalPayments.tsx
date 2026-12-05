@@ -51,7 +51,7 @@ export function GlobalPayments() {
           </Reveal>
           <Reveal className="mt-5 max-w-xl text-[1.05rem] leading-relaxed text-white/70">
             <p>
-              Payments today flow across many rails, channels and systems. PayConnect&apos;s focus is
+              Payments today flow across many rails, channels and systems. RupeeHub&apos;s focus is
               bringing them together into connected experiences — so money, data and businesses stay
               in sync.
             </p>
@@ -84,7 +84,7 @@ export function GlobalPayments() {
               sizes="(max-width: 1024px) 100vw, 52vw"
               className="object-cover"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#0B1120] via-[#0B1120]/55 to-[#0B1120]/25" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#14100C] via-[#14100C]/55 to-[#14100C]/25" />
 
             {/* node + link overlay */}
             <svg viewBox="0 0 100 75" preserveAspectRatio="none" className="absolute inset-0 h-full w-full" aria-hidden>
@@ -98,7 +98,7 @@ export function GlobalPayments() {
                     y1={na.y * 0.75}
                     x2={nb.x}
                     y2={nb.y * 0.75}
-                    stroke="rgba(147,170,255,0.5)"
+                    stroke="rgba(255,150,54,0.55)"
                     strokeWidth={0.3}
                     vectorEffect="non-scaling-stroke"
                   />
@@ -111,7 +111,7 @@ export function GlobalPayments() {
                       cx={n.x}
                       cy={n.y * 0.75}
                       r={1.4}
-                      fill="rgba(129,160,255,0.9)"
+                      fill="rgba(255,138,40,0.95)"
                       vectorEffect="non-scaling-stroke"
                       initial={{ opacity: 0.3, scale: 1 }}
                       animate={{ opacity: [0.3, 1, 0.3], scale: [1, 1.6, 1] }}

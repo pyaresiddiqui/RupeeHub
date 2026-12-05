@@ -3,7 +3,7 @@
  *
  * NOTE FOR THE OWNER: These are proposed service categories that shape the
  * brand's offering. They are not a confirmation that every service is live
- * today. Set `available: true` only for services PayConnect actually offers
+ * today. Set `available: true` only for services RupeeHub actually offers
  * and is permitted to offer. Cards and pages render for every entry, but you
  * can filter by `available` wherever you want to publish only verified ones.
  */
@@ -68,7 +68,7 @@ export const solutions: Solution[] = [
     summary:
       "Accept payments across cards, UPI, net banking and wallets through a clean, reliable checkout experience.",
     overview:
-      "PayConnect's payment gateway approach is built to help businesses accept online payments across popular methods with a smooth, dependable checkout. The focus is on a clean customer experience, straightforward integration and clear visibility into every transaction.",
+      "RupeeHub's payment gateway approach is built to help businesses accept online payments across popular methods with a smooth, dependable checkout. The focus is on a clean customer experience, straightforward integration and clear visibility into every transaction.",
     capabilities: [
       {
         title: "Multiple payment methods",
@@ -132,7 +132,7 @@ export const solutions: Solution[] = [
     summary:
       "Enable fast, familiar UPI collections with QR codes, intents and collect requests tailored to your business.",
     overview:
-      "UPI is central to how India pays. PayConnect's UPI-focused approach helps businesses collect payments quickly through familiar flows — from QR codes to collect requests — designed around real customer behaviour.",
+      "UPI is central to how India pays. RupeeHub's UPI-focused approach helps businesses collect payments quickly through familiar flows — from QR codes to collect requests — designed around real customer behaviour.",
     capabilities: [
       { title: "QR & intent flows", description: "Support for QR-based and app intent payment experiences customers already know." },
       { title: "Collect requests", description: "Request payments from customers with clear, trackable collection flows." },
@@ -168,7 +168,7 @@ export const solutions: Solution[] = [
     summary:
       "Send payment links, automate reminders and keep collections organised — ideal for invoices and recurring billing.",
     overview:
-      "PayConnect's payment collection approach helps businesses get paid faster without heavy manual effort. Share payment links, keep track of what's pending and bring structure to how collections are recorded and reconciled.",
+      "RupeeHub's payment collection approach helps businesses get paid faster without heavy manual effort. Share payment links, keep track of what's pending and bring structure to how collections are recorded and reconciled.",
     capabilities: [
       { title: "Shareable payment links", description: "Create and send links so customers can pay from anywhere, on any device." },
       { title: "Automated reminders", description: "Reduce chasing with structured reminder workflows for pending payments." },
@@ -204,7 +204,7 @@ export const solutions: Solution[] = [
     summary:
       "Clean, well-structured integration options so engineering teams can embed payments into any product.",
     overview:
-      "PayConnect's API integration approach is built for engineering teams. The goal is clear building blocks, sensible defaults and dependable behaviour so payments can be embedded into web apps, mobile apps and internal systems without friction.",
+      "RupeeHub's API integration approach is built for engineering teams. The goal is clear building blocks, sensible defaults and dependable behaviour so payments can be embedded into web apps, mobile apps and internal systems without friction.",
     capabilities: [
       { title: "Structured endpoints", description: "Well-organised integration points designed to be predictable and easy to work with." },
       { title: "Web & mobile ready", description: "Integration patterns suited to both web and mobile product surfaces." },
@@ -443,7 +443,7 @@ export const solutions: Solution[] = [
     faqs: [
       { question: "What makes a solution 'enterprise'?", answer: "Enterprise engagements typically involve higher volumes, multiple systems and a greater need for structure. The approach is tailored accordingly." },
       { question: "Can payments integrate with our existing systems?", answer: "The approach is integration-first and designed to connect across enterprise systems. Specifics are scoped during planning." },
-      { question: "How do enterprises engage PayConnect?", answer: "Contact us or use the Partner page and our team will arrange a detailed discussion." },
+      { question: "How do enterprises engage RupeeHub?", answer: "Contact us or use the Partner page and our team will arrange a detailed discussion." },
     ],
     hasPage: false,
     available: false,

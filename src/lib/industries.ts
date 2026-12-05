@@ -1,5 +1,5 @@
 /**
- * Industries PayConnect focuses on. Entries with `hasPage: true` have a
+ * Industries RupeeHub focuses on. Entries with `hasPage: true` have a
  * dedicated detail route; the rest render as cards on the industries index.
  */
 
@@ -38,7 +38,7 @@ export const industries: Industry[] = [
     hasPage: true,
     headline: "Payment experiences built for online stores",
     overview:
-      "Online stores live and die by checkout. PayConnect focuses on payment experiences that feel fast and familiar to shoppers, while giving store owners organised visibility into every order and payment.",
+      "Online stores live and die by checkout. RupeeHub focuses on payment experiences that feel fast and familiar to shoppers, while giving store owners organised visibility into every order and payment.",
     needs: [
       "A smooth, mobile-first checkout that reduces drop-off",
       "Support for the payment methods shoppers expect",
@@ -61,7 +61,7 @@ export const industries: Industry[] = [
     hasPage: true,
     headline: "Payments for retail and wholesale operations",
     overview:
-      "Retail and wholesale businesses juggle in-store sales, distributor payments and multiple outlets. PayConnect focuses on practical acceptance and collection tools that fit these everyday realities.",
+      "Retail and wholesale businesses juggle in-store sales, distributor payments and multiple outlets. RupeeHub focuses on practical acceptance and collection tools that fit these everyday realities.",
     needs: [
       "Flexible payment acceptance in-store and online",
       "Simple collection from distributors and partners",
@@ -84,7 +84,7 @@ export const industries: Industry[] = [
     hasPage: true,
     headline: "Payment building blocks for startups",
     overview:
-      "Startups need to move fast without boxing themselves in. PayConnect focuses on clean, integration-friendly payment building blocks that let teams launch quickly and scale as they grow.",
+      "Startups need to move fast without boxing themselves in. RupeeHub focuses on clean, integration-friendly payment building blocks that let teams launch quickly and scale as they grow.",
     needs: [
       "Fast, developer-friendly integration",
       "Flexibility to adapt as the product evolves",

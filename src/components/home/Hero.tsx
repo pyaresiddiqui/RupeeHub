@@ -1,91 +1,116 @@
 "use client";
 
-import Link from "next/link";
-import { motion, useReducedMotion, type Variants } from "framer-motion";
-import { ArrowRight } from "lucide-react";
+import { useRef } from "react";
+import {
+  motion,
+  useReducedMotion,
+  useScroll,
+  useTransform,
+  type Variants,
+} from "framer-motion";
 import { Container } from "@/components/ui/Container";
-import { PhoneShowcase } from "./PhoneShowcase";
+import { HeroVisual } from "./HeroVisual";
 
 const indicators = [
   "Business-focused technology",
-  "Secure-by-design approach",
-  "Scalable solutions",
+  "Secure by design",
+  "Built to scale",
 ];
 
 export function Hero() {
   const prefersReduced = useReducedMotion();
+  const sectionRef = useRef<HTMLElement>(null);
+
+  // Subtle scroll-based parallax — the visual and the oversized glyph drift
+  // at different rates to create layered depth as the page scrolls.
+  const { scrollYProgress } = useScroll({
+    target: sectionRef,
+    offset: ["start start", "end start"],
+  });
+  const visualY = useTransform(scrollYProgress, [0, 1], [0, prefersReduced ? 0 : -72]);
+  const glyphY = useTransform(scrollYProgress, [0, 1], [0, prefersReduced ? 0 : 90]);
+  const copyY = useTransform(scrollYProgress, [0, 1], [0, prefersReduced ? 0 : 40]);
 
   const container: Variants = {
     hidden: {},
-    visible: { transition: { staggerChildren: 0.09, delayChildren: 0.05 } },
+    visible: { transition: { staggerChildren: 0.1, delayChildren: 0.05 } },
   };
   const item: Variants = prefersReduced
     ? { hidden: { opacity: 1 }, visible: { opacity: 1 } }
     : {
-        hidden: { opacity: 0, y: 18 },
-        visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: [0.21, 0.47, 0.32, 0.98] } },
+        hidden: { opacity: 0, y: 22 },
+        visible: {
+          opacity: 1,
+          y: 0,
+          transition: { duration: 0.65, ease: [0.21, 0.47, 0.32, 0.98] },
+        },
       };
 
   return (
-    <section className="relative isolate overflow-hidden hero-aurora text-white">
-      {/* faint engineering grid + soft glow, contained to the hero */}
+    <section
+      ref={sectionRef}
+      className="relative isolate overflow-hidden hero-aurora text-white"
+    >
+      {/* Layered background — bespoke, not a flat gradient */}
       <div aria-hidden className="hero-grid pointer-events-none absolute inset-0 -z-10" />
-      <div
+      {/* Oversized ghost rupee glyph for editorial depth */}
+      <motion.span
         aria-hidden
-        className="pointer-events-none absolute -right-[12%] -top-24 -z-10 h-[38rem] w-[38rem] rounded-full bg-violet-500/20 blur-[130px]"
-      />
+        style={{ y: glyphY }}
+        className="pointer-events-none absolute -left-10 top-1/2 -z-10 -translate-y-1/2 select-none font-display text-[26rem] font-bold leading-none text-white/[0.035] sm:text-[34rem] lg:-left-16 lg:text-[42rem]"
+      >
+        ₹
+      </motion.span>
 
-      <Container className="relative pt-32 pb-20 sm:pt-40 sm:pb-24 lg:pt-44 lg:pb-28">
-        <div className="grid items-center gap-10 lg:grid-cols-[1.02fr_0.98fr] lg:gap-10">
-          {/* Left — headline */}
-          <motion.div variants={container} initial="hidden" animate="visible">
+      <Container className="relative pt-32 pb-24 sm:pt-40 sm:pb-28 lg:pt-44 lg:pb-32">
+        <div className="grid items-center gap-14 lg:grid-cols-[1.05fr_0.95fr] lg:gap-10">
+          {/* Left — oversized editorial headline */}
+          <motion.div
+            variants={container}
+            initial="hidden"
+            animate="visible"
+            style={{ y: copyY }}
+          >
             <motion.span
               variants={item}
-              className="inline-flex items-center gap-2.5 text-[0.7rem] font-semibold uppercase tracking-eyebrow text-white/70"
+              className="inline-flex items-center gap-3 text-[0.68rem] font-semibold uppercase tracking-[0.22em] text-cobalt-300"
             >
-              <span className="h-px w-7 bg-white/40" />
-              Powering Payments · Connecting Businesses
+              <span className="h-px w-8 bg-cobalt-400/60" />
+              Financial Technology · Digital Payments
             </motion.span>
 
             <motion.h1
               variants={item}
-              className="mt-7 text-balance text-[2.75rem] font-semibold leading-[1.03] tracking-tightest text-white sm:text-[3.5rem] lg:text-[4.1rem]"
+              className="mt-7 text-balance font-display font-semibold tracking-tightest text-white"
+              style={{ lineHeight: 0.98 }}
             >
-              Financial Technology
-              <br />
-              Built for Business.
+              <span className="block text-[3rem] sm:text-[4rem] lg:text-[5.1rem]">Powering</span>
+              <span className="block text-[3rem] sm:text-[4rem] lg:text-[5.1rem]">the Future of</span>
+              <span className="mt-1 block bg-gradient-to-r from-cobalt-300 via-cobalt-400 to-cobalt-600 bg-clip-text text-[3rem] text-transparent sm:text-[4rem] lg:text-[5.1rem]">
+                Digital Payments.
+              </span>
             </motion.h1>
 
             <motion.p
               variants={item}
-              className="mt-7 max-w-xl text-pretty text-lg leading-relaxed text-white/75"
+              className="mt-8 max-w-lg text-pretty text-lg leading-relaxed text-white/70"
             >
-              Smarter digital payment experiences and connected financial technology to help
-              businesses move forward.
+              Smarter financial technology designed to simplify payments, empower businesses and
+              create seamless digital experiences.
             </motion.p>
 
-            {/* Single, quiet action — no stacked CTA buttons in the hero */}
-            <motion.div variants={item} className="mt-9">
-              <Link
-                href="/solutions"
-                className="group inline-flex items-center gap-2 text-[0.95rem] font-semibold text-white"
-              >
-                <span className="border-b border-white/35 pb-0.5 transition-colors group-hover:border-white">
-                  Explore our solutions
-                </span>
-                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-              </Link>
-            </motion.div>
-
-            {/* Trust strip — hairline separated, on gradient */}
+            {/* Hairline metric strip — informational, not interactive */}
             <motion.ul
               variants={item}
-              className="mt-9 flex flex-col gap-3 border-t border-white/15 pt-6 text-sm text-white/70 sm:mt-12 sm:flex-row sm:items-center sm:gap-0"
+              className="mt-10 flex flex-col gap-3 border-t border-white/12 pt-6 text-sm text-white/65 sm:flex-row sm:items-center sm:gap-0"
             >
               {indicators.map((label, i) => (
-                <li key={label} className={i > 0 ? "sm:ml-5 sm:border-l sm:border-white/15 sm:pl-5" : ""}>
+                <li
+                  key={label}
+                  className={i > 0 ? "sm:ml-5 sm:border-l sm:border-white/12 sm:pl-5" : ""}
+                >
                   <span className="flex items-center gap-2">
-                    <span className="h-1 w-1 rounded-full bg-white/50" />
+                    <span className="h-1 w-1 rounded-full bg-cobalt-400" />
                     {label}
                   </span>
                 </li>
@@ -93,17 +118,32 @@ export function Hero() {
             </motion.ul>
           </motion.div>
 
-          {/* Right — illustrative app mockup */}
-          <motion.div
-            initial={prefersReduced ? undefined : { opacity: 0, scale: 0.95 }}
-            animate={prefersReduced ? undefined : { opacity: 1, scale: 1 }}
-            transition={{ duration: 0.7, ease: [0.21, 0.47, 0.32, 0.98], delay: 0.15 }}
-            className="relative"
-          >
-            <PhoneShowcase />
+          {/* Right — layered animated payment composition */}
+          <motion.div style={{ y: visualY }} className="relative">
+            <HeroVisual />
           </motion.div>
         </div>
       </Container>
+
+      {/* Quiet scroll cue — a line, not a button */}
+      <motion.div
+        aria-hidden
+        initial={prefersReduced ? undefined : { opacity: 0 }}
+        animate={prefersReduced ? undefined : { opacity: 1 }}
+        transition={{ delay: 1.1, duration: 0.8 }}
+        className="pointer-events-none absolute bottom-6 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-2 lg:flex"
+      >
+        <span className="text-[0.6rem] font-medium uppercase tracking-[0.3em] text-white/40">
+          Scroll
+        </span>
+        <span className="relative h-10 w-px overflow-hidden bg-white/15">
+          <motion.span
+            className="absolute inset-x-0 top-0 h-4 bg-cobalt-400"
+            animate={prefersReduced ? undefined : { y: [-16, 40] }}
+            transition={{ duration: 1.8, repeat: Infinity, ease: "easeInOut" }}
+          />
+        </span>
+      </motion.div>
     </section>
   );
 }

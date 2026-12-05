@@ -91,7 +91,7 @@ function ArchitectureDiagram() {
       <div className="rounded-xl border border-cobalt-200 bg-gradient-to-br from-cobalt-50 to-cobalt-100/60 p-5 text-center">
         <div className="flex items-center justify-center gap-2">
           <Code2 className="h-4.5 w-4.5 text-cobalt-600" />
-          <span className="text-sm font-semibold text-ink">PayConnect API Layer</span>
+          <span className="text-sm font-semibold text-ink">RupeeHub API Layer</span>
         </div>
         <p className="mt-1 text-[0.8rem] text-slate">Integration · Workflows · Automation</p>
       </div>

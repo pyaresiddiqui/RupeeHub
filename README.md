@@ -1,6 +1,6 @@
-# PayConnect — Fintech Website
+# RupeeHub — Fintech Website
 
-A premium, production-ready marketing website for **PayConnect**, a financial
+A premium, production-ready marketing website for **RupeeHub**, a financial
 technology-focused business based in India.
 
 > **Powering Payments. Connecting Businesses.**
@@ -76,7 +76,7 @@ src/
 - **Company details** (phone, email, address, GSTIN, tagline, nav): `src/lib/site.ts`
 - **Solutions**: `src/lib/solutions.ts`
   - Each solution has an `available` flag. It is `false` by default.
-  - **Set `available: true` only for services PayConnect actually offers and is
+  - **Set `available: true` only for services RupeeHub actually offers and is
     permitted to offer.** The flag lets you filter so that only verified
     offerings are published, without deleting the content.
   - `hasPage: true` gives a solution its own detail route under `/solutions/<slug>`.
@@ -105,8 +105,8 @@ To enable email, set in `.env.local`:
 
 ```
 RESEND_API_KEY=your_resend_api_key
-CONTACT_INBOX=payconnect48@gmail.com
-CONTACT_FROM="PayConnect Website <noreply@yourdomain.com>"
+CONTACT_INBOX=rupeehub31@gmail.com
+CONTACT_FROM="RupeeHub Website <noreply@yourdomain.com>"
 ```
 
 (`CONTACT_FROM` must be a verified sender/domain in your Resend account.)
@@ -118,7 +118,7 @@ CONTACT_FROM="PayConnect Website <noreply@yourdomain.com>"
 - **Colours** and **typography** are defined in `tailwind.config.ts` and
   `src/app/globals.css`.
 - **Fonts**: Manrope (display/headings) + Inter (body), via `next/font`.
-- **Logo assets**: `public/brand/` — the official PayConnect lockup and symbol.
+- **Logo assets**: `public/brand/` — the official RupeeHub lockup and symbol.
 - Animations use Framer Motion and **respect `prefers-reduced-motion`**.
 
 The visual language is editorial but layered: hairline borders, generous

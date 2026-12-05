@@ -40,7 +40,7 @@ export function Footer() {
                 className="h-9 w-9 rounded-lg"
               />
               <span className="font-display text-[1.2rem] font-semibold tracking-tight text-white">
-                PayConnect
+                RupeeHub
               </span>
             </Link>
             <p className="mt-6 text-sm leading-relaxed text-white/60">{site.description}</p>
@@ -126,7 +126,7 @@ export function Footer() {
           <div className="mt-6 flex flex-col gap-3 text-xs text-white/45 sm:flex-row sm:items-center sm:justify-between">
             <p>© {copyrightYear} {site.name}. All Rights Reserved.</p>
             <p className="max-w-xl sm:text-right">
-              PayConnect is a financial technology-focused business. Information on this website is
+              RupeeHub is a financial technology-focused business. Information on this website is
               provided for general purposes and does not constitute financial advice.
             </p>
           </div>

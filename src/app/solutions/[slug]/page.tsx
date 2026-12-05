@@ -79,7 +79,7 @@ export default async function SolutionDetailPage({
         <div className="border-b border-line bg-paper">
           <div className="mx-auto max-w-[1200px] px-6 py-3.5 lg:px-8">
             <p className="text-xs leading-relaxed text-muted">
-              This describes a proposed capability within PayConnect&apos;s offering. Availability
+              This describes a proposed capability within RupeeHub&apos;s offering. Availability
               and exact scope for your business are confirmed during onboarding.
             </p>
           </div>

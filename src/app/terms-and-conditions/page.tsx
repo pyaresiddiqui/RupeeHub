@@ -5,7 +5,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Terms & Conditions",
   description:
-    "The terms governing your use of the PayConnect website and the information presented on it.",
+    "The terms governing your use of the RupeeHub website and the information presented on it.",
   alternates: { canonical: "/terms-and-conditions" },
 };
 
@@ -17,9 +17,9 @@ const sections: LegalSection[] = [
     ],
   },
   {
-    heading: "About PayConnect",
+    heading: "About RupeeHub",
     body: [
-      `${site.name} is a financial technology-focused business (Proprietor: ${site.proprietor}). References on this website to solutions and capabilities describe PayConnect's areas of focus and the direction of its offering. The availability and exact scope of any specific service are confirmed directly with each business.`,
+      `${site.name} is a financial technology-focused business (Proprietor: ${site.proprietor}). References on this website to solutions and capabilities describe RupeeHub's areas of focus and the direction of its offering. The availability and exact scope of any specific service are confirmed directly with each business.`,
     ],
   },
   {
@@ -52,13 +52,13 @@ const sections: LegalSection[] = [
   {
     heading: "Enquiries and communications",
     body: [
-      "Submitting an enquiry or form does not create any contract or obligation on either party. Any engagement between you and PayConnect is subject to a separate, mutually agreed arrangement.",
+      "Submitting an enquiry or form does not create any contract or obligation on either party. Any engagement between you and RupeeHub is subject to a separate, mutually agreed arrangement.",
     ],
   },
   {
     heading: "Limitation of liability",
     body: [
-      "To the maximum extent permitted by law, PayConnect shall not be liable for any indirect, incidental or consequential loss arising from your use of, or inability to use, this website or any content on it.",
+      "To the maximum extent permitted by law, RupeeHub shall not be liable for any indirect, incidental or consequential loss arising from your use of, or inability to use, this website or any content on it.",
     ],
   },
   {
@@ -91,7 +91,7 @@ export default function TermsPage() {
   return (
     <LegalPage
       title="Terms & Conditions"
-      intro="These terms govern your use of the PayConnect website. Please read them carefully before using the site."
+      intro="These terms govern your use of the RupeeHub website. Please read them carefully before using the site."
       lastUpdated="4 December 2026"
       crumbLabel="Terms & Conditions"
       crumbHref="/terms-and-conditions"

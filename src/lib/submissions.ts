@@ -26,7 +26,7 @@ function formatBody(kind: SubmissionKind, data: Record<string, string>): string 
     .filter(([key]) => key !== "website") // drop honeypot
     .map(([key, value]) => `${labelFor(key)}: ${value}`);
   return [
-    `New ${kind === "partner" ? "partnership enquiry" : "contact message"} from the PayConnect website`,
+    `New ${kind === "partner" ? "partnership enquiry" : "contact message"} from the RupeeHub website`,
     "",
     ...lines,
     "",
@@ -53,8 +53,8 @@ async function sendViaResend(
   data: Record<string, string>
 ): Promise<DeliveryResult> {
   const apiKey = process.env.RESEND_API_KEY;
-  const to = process.env.CONTACT_INBOX ?? "payconnect48@gmail.com";
-  const from = process.env.CONTACT_FROM ?? "PayConnect <onboarding@resend.dev>";
+  const to = process.env.CONTACT_INBOX ?? "rupeehub31@gmail.com";
+  const from = process.env.CONTACT_FROM ?? "RupeeHub <onboarding@resend.dev>";
 
   if (!apiKey) return { ok: false, via: "email", error: "not_configured" };
 

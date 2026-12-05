@@ -10,7 +10,7 @@ import { site, mapsEmbedSrc } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Contact Us",
   description:
-    "Get in touch with PayConnect. Call +91 9893763348, email payconnect48@gmail.com, or send us a message. Based in Gautam Buddha Nagar, Uttar Pradesh, India.",
+    "Get in touch with RupeeHub. Call +91 78369 90345, email rupeehub31@gmail.com, or send us a message. Based in Gautam Buddha Nagar, Uttar Pradesh, India.",
   alternates: { canonical: "/contact" },
 };
 

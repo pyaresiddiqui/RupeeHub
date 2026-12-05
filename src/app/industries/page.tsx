@@ -11,7 +11,7 @@ import { industries } from "@/lib/industries";
 export const metadata: Metadata = {
   title: "Industries We Serve",
   description:
-    "PayConnect focuses on payment technology for e-commerce, retail, startups, education, healthcare, travel, professional services and enterprises.",
+    "RupeeHub focuses on payment technology for e-commerce, retail, startups, education, healthcare, travel, professional services and enterprises.",
   alternates: { canonical: "/industries" },
 };
 

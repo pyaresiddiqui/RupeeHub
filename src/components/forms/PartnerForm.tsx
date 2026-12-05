@@ -56,13 +56,13 @@ export function PartnerForm() {
 
   if (status === "success") {
     return (
-      <div className="flex flex-col items-center rounded-2xl border border-emerald-200 bg-emerald-50/60 p-10 text-center">
-        <span className="flex h-14 w-14 items-center justify-center rounded-full bg-emerald-100 text-emerald-600">
+      <div className="flex flex-col items-center rounded-2xl border border-cobalt-200 bg-cobalt-50/70 p-10 text-center">
+        <span className="flex h-14 w-14 items-center justify-center rounded-full bg-cobalt-100 text-cobalt-600">
           <CheckCircle2 className="h-7 w-7" />
         </span>
         <h3 className="mt-5 text-xl font-semibold text-ink">Enquiry submitted</h3>
         <p className="mt-2 max-w-sm text-sm leading-relaxed text-muted">
-          Thank you for your interest in partnering with PayConnect. Our team will review your
+          Thank you for your interest in partnering with RupeeHub. Our team will review your
           enquiry and reach out to explore how we can work together.
         </p>
         <button
@@ -175,7 +175,7 @@ export function PartnerForm() {
       </button>
 
       <p className="text-xs text-muted">
-        By submitting, you agree that PayConnect may contact you about this partnership
+        By submitting, you agree that RupeeHub may contact you about this partnership
         enquiry, per our{" "}
         <a href="/privacy-policy" className="font-medium text-cobalt-600 hover:underline">
           Privacy Policy

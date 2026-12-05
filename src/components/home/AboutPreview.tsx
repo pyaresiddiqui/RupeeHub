@@ -10,7 +10,7 @@ export function AboutPreview() {
       <div className="grid items-center gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
         {/* Left — editorial statement */}
         <div>
-          <span className="eyebrow">About PayConnect</span>
+          <span className="eyebrow">About RupeeHub</span>
           <Reveal>
             <h2 className="mt-6 text-balance text-[2rem] font-semibold leading-[1.12] tracking-tightest text-ink sm:text-[2.6rem]">
               Built around your business, not a product catalogue.
@@ -18,7 +18,7 @@ export function AboutPreview() {
           </Reveal>
           <Reveal className="mt-7 max-w-xl space-y-4 text-[1.05rem] leading-relaxed text-slate">
             <p>
-              PayConnect is a financial technology-focused business committed to helping businesses
+              RupeeHub is a financial technology-focused business committed to helping businesses
               embrace modern digital payment experiences and technology-driven financial solutions.
             </p>
             <p>

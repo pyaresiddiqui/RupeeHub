@@ -39,7 +39,7 @@ export async function POST(request: Request) {
       {
         ok: false,
         error:
-          "We couldn't submit your enquiry right now. Please try again, or email us directly at payconnect48@gmail.com.",
+          "We couldn't submit your enquiry right now. Please try again, or email us directly at rupeehub31@gmail.com.",
       },
       { status: 502 }
     );

@@ -30,13 +30,13 @@ const reasons = [
 
 export function WhyChoose() {
   return (
-    <Section id="why-payconnect" tone="dark" spacing="lg" className="overflow-hidden">
+    <Section id="why-rupeehub" tone="dark" spacing="lg" className="overflow-hidden">
       <div className="grid gap-12 lg:grid-cols-[0.82fr_1.18fr] lg:gap-16">
         {/* Left — sticky heading */}
         <div className="lg:sticky lg:top-28 lg:self-start">
           <span className="inline-flex items-center gap-2.5 text-[0.7rem] font-semibold uppercase tracking-eyebrow text-cobalt-300">
             <span className="h-px w-6 bg-cobalt-300/50" />
-            Why PayConnect
+            Why RupeeHub
           </span>
           <Reveal>
             <h2 className="mt-6 text-balance text-[2rem] font-semibold leading-[1.12] tracking-tightest text-white sm:text-[2.6rem]">

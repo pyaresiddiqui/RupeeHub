@@ -5,7 +5,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "How PayConnect collects, uses and protects the information you share through this website.",
+    "How RupeeHub collects, uses and protects the information you share through this website.",
   alternates: { canonical: "/privacy-policy" },
 };
 
@@ -13,7 +13,7 @@ const sections: LegalSection[] = [
   {
     heading: "Introduction",
     body: [
-      `This Privacy Policy explains how ${site.name} ("PayConnect", "we", "us" or "our") handles information collected through this website. We are committed to respecting your privacy and handling your information responsibly.`,
+      `This Privacy Policy explains how ${site.name} ("RupeeHub", "we", "us" or "our") handles information collected through this website. We are committed to respecting your privacy and handling your information responsibly.`,
       "By using this website or submitting information through our forms, you agree to the practices described in this policy.",
     ],
   },
@@ -54,7 +54,7 @@ const sections: LegalSection[] = [
         list: [
           "With service providers who help us operate the website or communicate with you, under appropriate confidentiality arrangements.",
           "Where required by law, regulation or a valid legal request.",
-          "To protect the rights, safety or property of PayConnect, our users or others.",
+          "To protect the rights, safety or property of RupeeHub, our users or others.",
         ],
       },
     ],

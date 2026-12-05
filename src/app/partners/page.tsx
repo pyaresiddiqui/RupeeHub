@@ -10,7 +10,7 @@ import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 export const metadata: Metadata = {
   title: "Partner With Us",
   description:
-    "Explore technology collaborations and business opportunities with PayConnect. Submit a partnership enquiry and our team will reach out.",
+    "Explore technology collaborations and business opportunities with RupeeHub. Submit a partnership enquiry and our team will reach out.",
   alternates: { canonical: "/partners" },
 };
 
@@ -23,7 +23,7 @@ const opportunities = [
   {
     icon: Network,
     title: "Channel & referral",
-    text: "Introduce businesses in your network to PayConnect and grow together.",
+    text: "Introduce businesses in your network to RupeeHub and grow together.",
   },
   {
     icon: Rocket,
@@ -56,7 +56,7 @@ export default function PartnersPage() {
           { name: "Partner With Us", href: "/partners" },
         ]}
         title="Let's build better financial experiences together."
-        description="Connect with PayConnect to explore technology collaborations and business opportunities."
+        description="Connect with RupeeHub to explore technology collaborations and business opportunities."
       />
 
       <Section tone="paper" spacing="lg">
@@ -83,7 +83,7 @@ export default function PartnersPage() {
 
             <Reveal className="mt-8 border border-line bg-canvas p-6">
               <h3 className="text-[0.72rem] font-semibold uppercase tracking-eyebrow text-cobalt-600">
-                Why partner with PayConnect
+                Why partner with RupeeHub
               </h3>
               <ul className="mt-4 space-y-2.5">
                 {whyPartner.map((item) => (

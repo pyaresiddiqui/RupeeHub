@@ -14,7 +14,7 @@ export function FAQ() {
           <SectionHeading
             eyebrow="FAQ"
             title="Questions, answered"
-            description="A few common questions about PayConnect and how we work with businesses."
+            description="A few common questions about RupeeHub and how we work with businesses."
           />
           <Reveal className="mt-6">
             <Link href="/contact" className="link-accent">

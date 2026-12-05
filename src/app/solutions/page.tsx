@@ -11,7 +11,7 @@ import { solutions } from "@/lib/solutions";
 export const metadata: Metadata = {
   title: "Fintech Solutions",
   description:
-    "Explore PayConnect's payment and financial technology solutions — from payment gateway and UPI to collection, integration and enterprise payment technology.",
+    "Explore RupeeHub's payment and financial technology solutions — from payment gateway and UPI to collection, integration and enterprise payment technology.",
   alternates: { canonical: "/solutions" },
 };
 
@@ -46,7 +46,7 @@ export default function SolutionsPage() {
 
         <Reveal className="mt-10 border-t border-line pt-6 text-sm leading-relaxed text-slate">
           <strong className="font-medium text-ink">A note on our offering:</strong> The categories
-          above represent the direction of PayConnect&apos;s services and its capacity for growth.
+          above represent the direction of RupeeHub&apos;s services and its capacity for growth.
           Specific services are confirmed with each business based on requirements, agreements and
           applicable permissions.
         </Reveal>

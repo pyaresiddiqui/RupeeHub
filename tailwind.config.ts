@@ -15,50 +15,50 @@ const config: Config = {
     extend: {
       colors: {
         // Canvas & surfaces
-        canvas: "#FAFAF7", // warm off-white page background
+        canvas: "#FBF9F6", // premium warm off-white page background
         paper: "#FFFFFF", // cards / raised surfaces
-        ice: "#EAF2FC", // soft ice blue section tint
-        lavender: "#F1EEFB", // light lavender section tint
-        mist: "#EDEFF5", // very light blue-grey section tint
+        ice: "#FFF3EA", // soft warm-orange section tint
+        lavender: "#FBF0E7", // light cream section tint
+        mist: "#F4EFE8", // very light warm-grey section tint
         // Text
         ink: {
-          DEFAULT: "#0B1120", // midnight navy — headings / primary
-          700: "#1C2534",
-          600: "#2B3545",
+          DEFAULT: "#1A1410", // warm charcoal — headings / primary
+          700: "#2B231C",
+          600: "#3C3229",
         },
         slate: {
-          DEFAULT: "#454E5E", // body text
-          light: "#737B88",
+          DEFAULT: "#4A423B", // warm body text
+          light: "#7A7067",
         },
-        muted: "#8A919E",
+        muted: "#928A80",
         // Hairlines
         line: {
-          DEFAULT: "#E8E7E0", // warm hairline
-          strong: "#D8D7CE",
+          DEFAULT: "#ECE7DF", // warm hairline
+          strong: "#DCD5C9",
         },
-        // Accent — rich cobalt (used strategically)
+        // Accent — RupeeHub vermilion-orange (used strategically)
         cobalt: {
-          50: "#EEF1FE",
-          100: "#DCE2FD",
-          200: "#BBC7FB",
-          300: "#8FA3F6",
-          400: "#5B74EE",
-          500: "#3450E6",
-          600: "#1E3ED9", // primary cobalt
-          700: "#1A33B4",
-          800: "#172C91",
+          50: "#FFF4ED",
+          100: "#FFE6D5",
+          200: "#FFC9A8",
+          300: "#FFA573",
+          400: "#FF7E3E",
+          500: "#FB5E1C",
+          600: "#EC4A12", // primary vermilion-orange
+          700: "#C33A0E",
+          800: "#9B2F0F",
         },
-        // Secondary — muted steel blue
+        // Secondary — warm coral
         steel: {
-          DEFAULT: "#5E7595",
-          light: "#8DA0BC",
-          dark: "#44587A",
+          DEFAULT: "#C0563A",
+          light: "#E08A6C",
+          dark: "#93402A",
         },
-        // Dark section surface
+        // Dark section surface — deep charcoal
         midnight: {
-          DEFAULT: "#0B1120",
-          600: "#121A2B",
-          500: "#1A2335",
+          DEFAULT: "#14100C",
+          600: "#1E1813",
+          500: "#2A221B",
         },
       },
       fontFamily: {
@@ -81,11 +81,11 @@ const config: Config = {
         "2xl": "1.125rem",
       },
       boxShadow: {
-        xs: "0 1px 2px rgba(11,17,32,0.04)",
-        sm: "0 1px 3px rgba(11,17,32,0.05), 0 1px 2px rgba(11,17,32,0.03)",
-        md: "0 10px 34px -12px rgba(11,17,32,0.14)",
-        lg: "0 24px 60px -24px rgba(11,17,32,0.22)",
-        focus: "0 0 0 3px rgba(30,62,217,0.18)",
+        xs: "0 1px 2px rgba(26,20,16,0.04)",
+        sm: "0 1px 3px rgba(26,20,16,0.05), 0 1px 2px rgba(26,20,16,0.03)",
+        md: "0 10px 34px -12px rgba(26,20,16,0.14)",
+        lg: "0 24px 60px -24px rgba(26,20,16,0.22)",
+        focus: "0 0 0 3px rgba(236,74,18,0.20)",
       },
       maxWidth: {
         prose: "68ch",

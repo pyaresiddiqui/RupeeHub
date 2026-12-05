@@ -51,13 +51,13 @@ export function ContactForm() {
 
   if (status === "success") {
     return (
-      <div className="flex flex-col items-center rounded-2xl border border-emerald-200 bg-emerald-50/60 p-10 text-center">
-        <span className="flex h-14 w-14 items-center justify-center rounded-full bg-emerald-100 text-emerald-600">
+      <div className="flex flex-col items-center rounded-2xl border border-cobalt-200 bg-cobalt-50/70 p-10 text-center">
+        <span className="flex h-14 w-14 items-center justify-center rounded-full bg-cobalt-100 text-cobalt-600">
           <CheckCircle2 className="h-7 w-7" />
         </span>
         <h3 className="mt-5 text-xl font-semibold text-ink">Message received</h3>
         <p className="mt-2 max-w-sm text-sm leading-relaxed text-muted">
-          Thanks for reaching out to PayConnect. Our team will review your message and get
+          Thanks for reaching out to RupeeHub. Our team will review your message and get
           back to you soon.
         </p>
         <button
@@ -159,7 +159,7 @@ export function ContactForm() {
       </button>
 
       <p className="text-xs text-muted">
-        By submitting, you agree that PayConnect may contact you about your enquiry. We handle
+        By submitting, you agree that RupeeHub may contact you about your enquiry. We handle
         your details per our{" "}
         <a href="/privacy-policy" className="font-medium text-cobalt-600 hover:underline">
           Privacy Policy

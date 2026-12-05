@@ -1,8 +1,8 @@
 {
-  "name": "payconnect",
+  "name": "rupeehub",
   "version": "1.0.0",
   "private": true,
-  "description": "PayConnect — Financial technology website",
+  "description": "RupeeHub — Financial technology website",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

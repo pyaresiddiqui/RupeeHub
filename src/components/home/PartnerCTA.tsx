@@ -34,7 +34,7 @@ export function PartnerCTA() {
               Let&apos;s build something better together.
             </h2>
             <p className="mt-4 max-w-md text-[1.05rem] leading-relaxed text-slate">
-              Connect with PayConnect to explore technology collaborations and business
+              Connect with RupeeHub to explore technology collaborations and business
               opportunities that create value on both sides.
             </p>
 

@@ -74,6 +74,12 @@
   }
 }
 
+@keyframes hero-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
 @layer utilities {
   .text-balance {
     text-wrap: balance;
@@ -88,21 +94,21 @@
     background-size: 22px 22px;
   }
 
-  /* Hero: a rich, restrained indigo → cobalt → violet aurora.
+  /* Hero: a rich, restrained charcoal → vermilion → amber aurora.
      Restricted to the hero area only — the rest of the site stays light. */
   .hero-aurora {
-    background-color: #12163a;
+    background-color: #17110c;
     background-image:
-      radial-gradient(115% 120% at 100% 0%, rgba(129, 92, 240, 0.55) 0%, rgba(129, 92, 240, 0) 50%),
-      radial-gradient(120% 120% at 0% 100%, rgba(30, 62, 217, 0.5) 0%, rgba(30, 62, 217, 0) 55%),
-      linear-gradient(142deg, #0f1437 0%, #1a267c 52%, #271a60 100%);
+      radial-gradient(115% 120% at 100% 0%, rgba(255, 150, 54, 0.42) 0%, rgba(255, 150, 54, 0) 50%),
+      radial-gradient(120% 120% at 0% 100%, rgba(236, 74, 18, 0.44) 0%, rgba(236, 74, 18, 0) 55%),
+      linear-gradient(142deg, #140f0a 0%, #3c1c0b 52%, #28130a 100%);
   }
-  /* Premium midnight-navy section with subtle indigo/cobalt light leaks */
+  /* Premium charcoal section with subtle amber/vermilion light leaks */
   .section-navy {
-    background-color: #0b1120;
+    background-color: #14100c;
     background-image:
-      radial-gradient(85% 120% at 100% 0%, rgba(99, 102, 241, 0.2) 0%, rgba(99, 102, 241, 0) 55%),
-      radial-gradient(80% 120% at 0% 100%, rgba(30, 62, 217, 0.22) 0%, rgba(30, 62, 217, 0) 55%);
+      radial-gradient(85% 120% at 100% 0%, rgba(255, 150, 60, 0.16) 0%, rgba(255, 150, 60, 0) 55%),
+      radial-gradient(80% 120% at 0% 100%, rgba(236, 74, 18, 0.20) 0%, rgba(236, 74, 18, 0) 55%);
   }
   /* Faint engineering grid, masked toward the visual side */
   .hero-grid {

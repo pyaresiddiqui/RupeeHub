@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   description: site.description,
   applicationName: site.name,
   keywords: [
-    "PayConnect",
+    "RupeeHub",
     "fintech India",
     "payment technology",
     "payment gateway",
@@ -61,13 +61,13 @@ export const metadata: Metadata = {
     googleBot: { index: true, follow: true, "max-image-preview": "large" },
   },
   icons: {
-    icon: [{ url: "/brand/payconnect-symbol.webp", type: "image/webp" }],
-    apple: [{ url: "/brand/payconnect-symbol.webp" }],
+    icon: [{ url: "/brand/rupeehub-symbol.webp", type: "image/webp" }],
+    apple: [{ url: "/brand/rupeehub-symbol.webp" }],
   },
 };
 
 export const viewport: Viewport = {
-  themeColor: "#FAFAF7",
+  themeColor: "#FBF9F6",
   width: "device-width",
   initialScale: 1,
 };

@@ -1,39 +1,39 @@
 /**
- * Central site configuration for PayConnect.
+ * Central site configuration for RupeeHub.
  * All company facts live here so pages, metadata, schema and the footer
  * stay consistent. Only verified details from the business brief are used.
  */
 
 export const site = {
-  name: "PayConnect",
-  legalName: "PayConnect",
-  tagline: "Powering Payments. Connecting Businesses.",
+  name: "RupeeHub",
+  legalName: "RupeeHub",
+  tagline: "Powering the Future of Digital Payments",
   description:
-    "PayConnect is a financial technology-focused business helping businesses embrace modern digital payment experiences and technology-driven financial solutions.",
+    "RupeeHub is a financial technology-focused business helping businesses embrace modern digital payment experiences and technology-driven financial solutions.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   locale: "en_IN",
   country: "India",
   foundedYear: 2025,
-  proprietor: "Md Farhan",
-  gstin: "09AMSPF0708J1ZV",
+  proprietor: "Suraj Tulshiram Bodhak",
+  gstin: "09DHUPB5986A1ZY",
   contact: {
-    phone: "+91 9893763348",
-    phoneHref: "tel:+919893763348",
-    email: "payconnect48@gmail.com",
-    emailHref: "mailto:payconnect48@gmail.com",
+    phone: "+91 78369 90345",
+    phoneHref: "tel:+917836990345",
+    email: "rupeehub31@gmail.com",
+    emailHref: "mailto:rupeehub31@gmail.com",
   },
   address: {
-    line1: "Cabin No. C013, B-128, First Floor",
+    line1: "Cabin No. C018, B-128, First Floor",
     line2: "Sector-2, Gautam Buddha Nagar",
     city: "Noida",
     region: "Uttar Pradesh",
     postalCode: "201301",
     country: "India",
-    full: "Cabin No. C013, B-128, First Floor, Sector-2, Gautam Buddha Nagar, Uttar Pradesh – 201301, India.",
+    full: "Cabin No. C018, B-128, First Floor, Sector-2, Gautam Buddha Nagar, Uttar Pradesh – 201301, India.",
   },
   logo: {
-    full: "/brand/payconnect-logo.webp",
-    symbol: "/brand/payconnect-symbol.webp",
+    full: "/brand/rupeehub-logo.webp",
+    symbol: "/brand/rupeehub-symbol.webp",
   },
   // Social links appear only when real, official accounts are supplied.
   social: [] as { label: string; href: string }[],
@@ -119,7 +119,7 @@ export const mainNav: NavItem[] = [
     href: "/#faq",
     children: [
       { label: "How It Works", href: "/#how-it-works", description: "Our 4-step engagement" },
-      { label: "Why PayConnect", href: "/#why-payconnect", description: "What sets us apart" },
+      { label: "Why RupeeHub", href: "/#why-rupeehub", description: "What sets us apart" },
       { label: "FAQ", href: "/#faq", description: "Common questions answered" },
       { label: "Grievance & Support", href: "/grievance-redressal", description: "Raise a concern" },
     ],

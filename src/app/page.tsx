@@ -15,7 +15,7 @@ import { faqs } from "@/lib/faq";
 
 export const metadata: Metadata = {
   description:
-    "PayConnect is an India-based financial technology business delivering modern payment experiences, payment integration and business-focused digital solutions.",
+    "RupeeHub is an India-based financial technology business delivering modern payment experiences, payment integration and business-focused digital solutions.",
   alternates: { canonical: "/" },
 };
 

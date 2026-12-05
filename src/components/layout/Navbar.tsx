@@ -75,7 +75,7 @@ export function Navbar() {
               className="h-8 w-8 rounded-lg"
             />
             <span className="font-display text-[1.15rem] font-semibold tracking-tight text-white">
-              PayConnect
+              RupeeHub
             </span>
           </Link>
         ) : (

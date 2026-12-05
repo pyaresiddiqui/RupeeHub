@@ -11,7 +11,7 @@ type LogoProps = {
 };
 
 /**
- * PayConnect brand logo. Uses the official assets in /public/brand.
+ * RupeeHub brand logo. Uses the official assets in /public/brand.
  * `full` is the horizontal lockup; `symbol` is the standalone mark.
  */
 export function Logo({ variant = "full", className, priority, href = "/" }: LogoProps) {

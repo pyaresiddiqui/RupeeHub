@@ -1,0 +1,133 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-inter: "Inter", system-ui, sans-serif;
+    --font-manrope: "Manrope", var(--font-inter);
+  }
+
+  * {
+    border-color: theme("colors.line.DEFAULT");
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: theme("colors.canvas");
+    color: theme("colors.slate.DEFAULT");
+    overflow-x: clip;
+    font-family: var(--font-inter);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    font-feature-settings: "cv05", "ss01";
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-manrope);
+    color: theme("colors.ink.DEFAULT");
+    font-weight: 600;
+    letter-spacing: -0.02em;
+  }
+
+  ::selection {
+    background-color: theme("colors.cobalt.600");
+    color: #fff;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible,
+  [tabindex]:focus-visible {
+    outline: none;
+    box-shadow: theme("boxShadow.focus");
+    border-radius: 4px;
+  }
+}
+
+@layer components {
+  /* Eyebrow / kicker label */
+  .eyebrow {
+    @apply inline-flex items-center gap-2.5 text-[0.7rem] font-semibold uppercase text-cobalt-600;
+    letter-spacing: 0.18em;
+  }
+  .eyebrow::before {
+    content: "";
+    @apply h-px w-6 bg-cobalt-600/50;
+  }
+
+  /* Editorial accent link */
+  .link-accent {
+    @apply inline-flex items-center gap-1.5 text-sm font-semibold text-cobalt-600 transition-colors hover:text-cobalt-700;
+  }
+
+  /* Hairline-bordered surface (the core card treatment) */
+  .surface {
+    @apply rounded-xl border border-line bg-paper;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .text-pretty {
+    text-wrap: pretty;
+  }
+
+  /* Fine dotted backdrop for select sections */
+  .bg-dots {
+    background-image: radial-gradient(theme("colors.line.strong") 1px, transparent 1px);
+    background-size: 22px 22px;
+  }
+
+  /* Hero: a rich, restrained indigo → cobalt → violet aurora.
+     Restricted to the hero area only — the rest of the site stays light. */
+  .hero-aurora {
+    background-color: #12163a;
+    background-image:
+      radial-gradient(115% 120% at 100% 0%, rgba(129, 92, 240, 0.55) 0%, rgba(129, 92, 240, 0) 50%),
+      radial-gradient(120% 120% at 0% 100%, rgba(30, 62, 217, 0.5) 0%, rgba(30, 62, 217, 0) 55%),
+      linear-gradient(142deg, #0f1437 0%, #1a267c 52%, #271a60 100%);
+  }
+  /* Premium midnight-navy section with subtle indigo/cobalt light leaks */
+  .section-navy {
+    background-color: #0b1120;
+    background-image:
+      radial-gradient(85% 120% at 100% 0%, rgba(99, 102, 241, 0.2) 0%, rgba(99, 102, 241, 0) 55%),
+      radial-gradient(80% 120% at 0% 100%, rgba(30, 62, 217, 0.22) 0%, rgba(30, 62, 217, 0) 55%);
+  }
+  /* Faint engineering grid, masked toward the visual side */
+  .hero-grid {
+    background-image:
+      linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+    background-size: 58px 58px;
+    -webkit-mask-image: radial-gradient(circle at 72% 30%, black, transparent 72%);
+    mask-image: radial-gradient(circle at 72% 30%, black, transparent 72%);
+  }
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media (min-width: 1024px) {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #cfcfc6 transparent;
+  }
+}
